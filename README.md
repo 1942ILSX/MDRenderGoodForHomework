@@ -102,4 +102,6 @@ i18n tests 额外检查 language detection、language preference、旧 draft 保
 
 ## 许可证
 
-本项目使用仓库中的 [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)。依赖各自的许可证随 npm 包提供，构建时复制到 `static/vendor/`。
+本项目使用仓库中的 [GNU Affero General Public License v3.0 only (AGPL-3.0-only)](LICENSE)。依赖各自的许可证随 npm 包提供，构建时复制到 `static/vendor/`。
+
+Copyright (c) 2026 迷迭香的终端

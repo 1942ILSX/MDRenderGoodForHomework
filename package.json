@@ -20,5 +20,5 @@
   "devDependencies": {
     "esbuild": "^0.25.10"
   },
-  "license": "SEE LICENSE IN LICENSE"
+  "license": "AGPL-3.0-only"
 }
